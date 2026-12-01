@@ -1,0 +1,174 @@
+{
+  "fairness_sex_early": {
+    "with sex": {
+      "cv_roc_auc": 0.6957,
+      "cv_roc_auc_std": 0.0718,
+      "flag_rate_F": 0.7,
+      "flag_rate_M": 0.594
+    },
+    "without sex (production)": {
+      "cv_roc_auc": 0.6944,
+      "cv_roc_auc_std": 0.0725,
+      "flag_rate_F": 0.7,
+      "flag_rate_M": 0.625
+    }
+  },
+  "top_k_capture_test": {
+    "early": [
+      {
+        "share": 0.2,
+        "caught": 0.474,
+        "precision": 0.643
+      },
+      {
+        "share": 0.3,
+        "caught": 0.474,
+        "precision": 0.409
+      },
+      {
+        "share": 0.4,
+        "caught": 0.632,
+        "precision": 0.414
+      },
+      {
+        "share": 0.5,
+        "caught": 0.684,
+        "precision": 0.361
+      }
+    ],
+    "after_g1": [
+      {
+        "share": 0.2,
+        "caught": 0.632,
+        "precision": 0.857
+      },
+      {
+        "share": 0.3,
+        "caught": 0.842,
+        "precision": 0.727
+      },
+      {
+        "share": 0.4,
+        "caught": 0.895,
+        "precision": 0.586
+      },
+      {
+        "share": 0.5,
+        "caught": 1.0,
+        "precision": 0.528
+      }
+    ],
+    "after_g2": [
+      {
+        "share": 0.2,
+        "caught": 0.684,
+        "precision": 0.929
+      },
+      {
+        "share": 0.3,
+        "caught": 0.895,
+        "precision": 0.773
+      },
+      {
+        "share": 0.4,
+        "caught": 0.947,
+        "precision": 0.621
+      },
+      {
+        "share": 0.5,
+        "caught": 1.0,
+        "precision": 0.528
+      }
+    ]
+  },
+  "importance_top": [
+    {
+      "feature": "absences",
+      "importance": 0.0434,
+      "std": 0.0174
+    },
+    {
+      "feature": "goout",
+      "importance": 0.0314,
+      "std": 0.0174
+    },
+    {
+      "feature": "failures",
+      "importance": 0.0279,
+      "std": 0.0159
+    },
+    {
+      "feature": "Mjob",
+      "importance": 0.0073,
+      "std": 0.0032
+    },
+    {
+      "feature": "health",
+      "importance": 0.0062,
+      "std": 0.0046
+    },
+    {
+      "feature": "reason",
+      "importance": 0.0061,
+      "std": 0.0021
+    },
+    {
+      "feature": "traveltime",
+      "importance": 0.006,
+      "std": 0.0028
+    },
+    {
+      "feature": "age",
+      "importance": 0.006,
+      "std": 0.0071
+    }
+  ],
+  "subgroups_early_test": [
+    {
+      "group": "sex=F",
+      "students": 40,
+      "at_risk": 14,
+      "recall": 0.786,
+      "flag_rate": 0.7
+    },
+    {
+      "group": "sex=M",
+      "students": 32,
+      "at_risk": 5,
+      "recall": 0.8,
+      "flag_rate": 0.625
+    },
+    {
+      "group": "school=GP",
+      "students": 63,
+      "at_risk": 17,
+      "recall": 0.765,
+      "flag_rate": 0.651
+    },
+    {
+      "group": "school=MS",
+      "students": 9,
+      "at_risk": 2,
+      "recall": 1.0,
+      "flag_rate": 0.778
+    },
+    {
+      "group": "address=R",
+      "students": 16,
+      "at_risk": 3,
+      "recall": 0.667,
+      "flag_rate": 0.75
+    },
+    {
+      "group": "address=U",
+      "students": 56,
+      "at_risk": 16,
+      "recall": 0.812,
+      "flag_rate": 0.643
+    }
+  ],
+  "absence_artifact_check": {
+    "mean_risk_absences_0": 0.4354,
+    "mean_risk_absences_4": 0.4653
+  }
+}

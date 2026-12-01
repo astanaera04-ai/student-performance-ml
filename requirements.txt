@@ -1,0 +1,2 @@
+# Used by Streamlit Community Cloud and Docker. For development: pip install -e ".[api,app,dev]"
+-e .[api,app]

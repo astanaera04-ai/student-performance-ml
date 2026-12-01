@@ -1,0 +1,197 @@
+{
+  "early": {
+    "best_model": "Logistic regression",
+    "threshold": 0.4337,
+    "test": {
+      "roc_auc": 0.716,
+      "pr_auc": 0.5473,
+      "recall": 0.7895,
+      "precision": 0.3125,
+      "f1": 0.4478,
+      "balanced_accuracy": 0.5834,
+      "brier": 0.2183,
+      "confusion": {
+        "tn": 20,
+        "fp": 33,
+        "fn": 4,
+        "tp": 15
+      },
+      "roc_auc_95ci": [
+        0.564,
+        0.8468
+      ]
+    },
+    "cv_leaderboard": [
+      {
+        "model": "Logistic regression",
+        "roc_auc": 0.6944,
+        "roc_auc_std": 0.0725,
+        "pr_auc": 0.4812,
+        "balanced_accuracy": 0.6393,
+        "seconds": 4.0
+      },
+      {
+        "model": "SVM (RBF)",
+        "roc_auc": 0.6897,
+        "roc_auc_std": 0.0753,
+        "pr_auc": 0.4821,
+        "balanced_accuracy": 0.536,
+        "seconds": 6.1
+      },
+      {
+        "model": "Random forest",
+        "roc_auc": 0.6518,
+        "roc_auc_std": 0.0669,
+        "pr_auc": 0.4366,
+        "balanced_accuracy": 0.6016,
+        "seconds": 71.3
+      },
+      {
+        "model": "Gradient boosting",
+        "roc_auc": 0.632,
+        "roc_auc_std": 0.0645,
+        "pr_auc": 0.4089,
+        "balanced_accuracy": 0.5998,
+        "seconds": 12.1
+      },
+      {
+        "model": "Baseline (majority)",
+        "roc_auc": 0.5,
+        "roc_auc_std": 0.0,
+        "pr_auc": 0.2561,
+        "balanced_accuracy": 0.5,
+        "seconds": 1.7
+      }
+    ]
+  },
+  "after_g1": {
+    "best_model": "Random forest",
+    "threshold": 0.6242,
+    "test": {
+      "roc_auc": 0.9523,
+      "pr_auc": 0.8853,
+      "recall": 0.8947,
+      "precision": 0.68,
+      "f1": 0.7727,
+      "balanced_accuracy": 0.8719,
+      "brier": 0.0997,
+      "confusion": {
+        "tn": 45,
+        "fp": 8,
+        "fn": 2,
+        "tp": 17
+      },
+      "roc_auc_95ci": [
+        0.9016,
+        0.9891
+      ]
+    },
+    "cv_leaderboard": [
+      {
+        "model": "Random forest",
+        "roc_auc": 0.913,
+        "roc_auc_std": 0.0369,
+        "pr_auc": 0.7809,
+        "balanced_accuracy": 0.8381,
+        "seconds": 73.3
+      },
+      {
+        "model": "Gradient boosting",
+        "roc_auc": 0.9121,
+        "roc_auc_std": 0.0404,
+        "pr_auc": 0.7543,
+        "balanced_accuracy": 0.8436,
+        "seconds": 11.6
+      },
+      {
+        "model": "SVM (RBF)",
+        "roc_auc": 0.9096,
+        "roc_auc_std": 0.025,
+        "pr_auc": 0.7901,
+        "balanced_accuracy": 0.7775,
+        "seconds": 6.0
+      },
+      {
+        "model": "Logistic regression",
+        "roc_auc": 0.9089,
+        "roc_auc_std": 0.0263,
+        "pr_auc": 0.7871,
+        "balanced_accuracy": 0.8032,
+        "seconds": 4.1
+      },
+      {
+        "model": "Baseline (majority)",
+        "roc_auc": 0.5,
+        "roc_auc_std": 0.0,
+        "pr_auc": 0.2561,
+        "balanced_accuracy": 0.5,
+        "seconds": 0.4
+      }
+    ]
+  },
+  "after_g2": {
+    "best_model": "Logistic regression",
+    "threshold": 0.6962,
+    "test": {
+      "roc_auc": 0.9613,
+      "pr_auc": 0.9174,
+      "recall": 0.6842,
+      "precision": 0.8667,
+      "f1": 0.7647,
+      "balanced_accuracy": 0.8232,
+      "brier": 0.0718,
+      "confusion": {
+        "tn": 51,
+        "fp": 2,
+        "fn": 6,
+        "tp": 13
+      },
+      "roc_auc_95ci": [
+        0.915,
+        0.9938
+      ]
+    },
+    "cv_leaderboard": [
+      {
+        "model": "Logistic regression",
+        "roc_auc": 0.9712,
+        "roc_auc_std": 0.0138,
+        "pr_auc": 0.9171,
+        "balanced_accuracy": 0.9234,
+        "seconds": 4.1
+      },
+      {
+        "model": "Random forest",
+        "roc_auc": 0.9683,
+        "roc_auc_std": 0.0154,
+        "pr_auc": 0.9083,
+        "balanced_accuracy": 0.9348,
+        "seconds": 74.8
+      },
+      {
+        "model": "SVM (RBF)",
+        "roc_auc": 0.9671,
+        "roc_auc_std": 0.0132,
+        "pr_auc": 0.9082,
+        "balanced_accuracy": 0.8617,
+        "seconds": 5.8
+      },
+      {
+        "model": "Gradient boosting",
+        "roc_auc": 0.9658,
+        "roc_auc_std": 0.0149,
+        "pr_auc": 0.8927,
+        "balanced_accuracy": 0.9348,
+        "seconds": 11.0
+      },
+      {
+        "model": "Baseline (majority)",
+        "roc_auc": 0.5,
+        "roc_auc_std": 0.0,
+        "pr_auc": 0.2561,
+        "balanced_accuracy": 0.5,
+        "seconds": 0.4
+      }
+    ]
+  }
+}
