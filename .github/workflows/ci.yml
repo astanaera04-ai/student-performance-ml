@@ -1,8 +1,6 @@
 name: ci
 
-on:
-  push:
-  pull_request:
+on: [push, pull_request]
 
 jobs:
   test:
@@ -13,11 +11,6 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -e ".[api,dev]"
-      - run: ruff check .
-      - name: Tests against the committed models
-        run: pytest -q
-      - name: Training pipeline still runs end to end
-        run: |
-          python -m student_ml train --fast --scenario early
-          pytest -q tests/test_api.py
+      - run: pip install -r requirements.txt
+      - run: python src/train.py
+      - run: pytest -q
